@@ -2,8 +2,7 @@
 
 ## Dashboard Preview
 
-![Dashboard](Screenshots/dashboard.png)
-
+![Dashboard](Screenshots/Dashboard.png)
 
 ## Project Objective
 
